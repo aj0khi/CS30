@@ -1,0 +1,33 @@
+package CRT;
+
+public class CRT 
+{
+	
+	
+	/*
+	 
+	 1) has-a relationship is a class containing another class
+		is-a relationship is a class becoming an extension of an existing class
+		
+	2) both
+
+
+	3) abstract methods will have no values until an inhered class
+		
+			
+	4) abstract class has more options when creating variables 
+	   interface has abstract methods but can not be inherited
+
+	6) 
+		a) doThat() is a method that returns a int
+		b) interface that stores a doThat() method
+		c) doThat() is only a method and the roo is where the method is being used
+		d) doThis() doThat() doNow() 
+		e) will return 10 not 2
+		f) calls on the super it inherits constructor to give value to rue Roo
+		g) no, because of the Roo class
+		h) yes, super.doThis()
+	 */
+	
+	
+}

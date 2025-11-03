@@ -1,0 +1,31 @@
+package CRT;
+
+public class CRT 
+{
+
+	/*
+	 * 1. An event-driven application executes code in response to events. An event is an interaction from the user, such as a button click.
+	 * 
+	 * 
+	 * 
+	 * 2.Displays in a GUI
+	 * 
+	 * 
+	 * 
+	 * 3.Yes the can. You can add components and change the layout. This could be adding more events the user can interact with or more displays that respond to the users events
+	 * 
+	 * 
+	 * 
+	 * 4. Yes. A label can be used as an output. This will be what responds to the multiple events the user inputs
+	 * 
+	 * 
+	 * 
+	 * 5. A GUI should display and respond quickly to each event, and without using an event-dispatching thread the GUI would not be able to output each time and event is entered
+	 * 
+	 * 
+	 * 
+	 * 6. A button is and event while a label responds to the event
+	 */ 
+	
+	
+}
